@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Busca - AutoFlow</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/busca.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo">Auto<span>Flow</span></a>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="quem-somos.html">Quem Somos</a>
+            <a href="contato.html">Contato</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="pedidos.html">Pedidos</a>
+        </nav>
+        <form class="busca-cabecalho" action="busca.html" method="get">
+            <input type="text" name="q" placeholder="Buscar produtos...">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <div class="faixa-pagina">
+        <h1>Busca de Produtos</h1>
+        <p class="caminho"><a href="../index.html">Inicio</a> &rsaquo; Busca</p>
+    </div>
+
+    <div class="container">
+
+        <section class="busca-barra">
+            <form class="formulario-busca" action="busca.html" method="get">
+                <input type="text" name="q" placeholder="Digite o nome do produto, modelo ou categoria..." value="sensor">
+                <button type="submit" class="botao-primario">Buscar</button>
+            </form>
+            <div class="busca-filtros">
+                <span class="rotulo-filtro">Filtrar por:</span>
+                <select name="categoria">
+                    <option value="">Todas as categorias</option>
+                    <option value="sensores">Sensores</option>
+                    <option value="controladores">Controladores</option>
+                    <option value="inversores">Inversores</option>
+                    <option value="robotica">Robotica</option>
+                    <option value="scada">SCADA</option>
+                    <option value="paineis">Paineis</option>
+                </select>
+                <select name="preco">
+                    <option value="">Qualquer preco</option>
+                    <option value="0-500">Ate R$ 500</option>
+                    <option value="500-2000">R$ 500 a R$ 2.000</option>
+                    <option value="2000-10000">R$ 2.000 a R$ 10.000</option>
+                    <option value="10000+">Acima de R$ 10.000</option>
+                </select>
+                <select name="ordenar">
+                    <option value="relevancia">Mais relevante</option>
+                    <option value="menor">Menor preco</option>
+                    <option value="maior">Maior preco</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="resultados">
+            <div class="cabecalho-resultados">
+                <p class="info-resultados">8 resultados encontrados para <strong>"sensor"</strong></p>
+            </div>
+
+            <div class="grade-resultados">
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul"><span>AF-100</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Sensores</p>
+                        <h3>Sensor de Proximidade AF-100</h3>
+                        <p class="descricao-curta">Sensor indutivo de proximidade para deteccao metalica em ambientes industriais.</p>
+                        <div class="preco-produto">
+                            <span class="preco-anterior">R$ 374,90</span>
+                            <span class="preco-atual">R$ 299,90</span>
+                        </div>
+                        <span class="etiqueta-oferta">20% OFF</span>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura"><span>AF-700</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Sensores</p>
+                        <h3>Sensor de Temperatura AF-700</h3>
+                        <p class="descricao-curta">Sensor PT100 de alta precisao para monitoramento termico em processos industriais.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 399,90</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul"><span>AF-200</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Controladores</p>
+                        <h3>Controlador PLC AF-200</h3>
+                        <p class="descricao-curta">Controlador logico programavel com 32 entradas e 32 saidas digitais.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 1.499,90</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura"><span>AF-300</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Paineis</p>
+                        <h3>Painel de Controle AF-300</h3>
+                        <p class="descricao-curta">Painel de controle industrial com IHM touchscreen de 10 polegadas.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 3.299,90</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul"><span>AF-400</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Modulos</p>
+                        <h3>Modulo de I/O AF-400</h3>
+                        <p class="descricao-curta">Modulo de expansao com 16 entradas e 16 saidas para sistemas PLC.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 599,90</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura"><span>AF-500</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Inversores</p>
+                        <h3>Inversor de Frequencia AF-500</h3>
+                        <p class="descricao-curta">Inversor de frequencia vetorial para controle de motores de ate 15 kW.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 2.199,90</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul"><span>AF-600</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Robotica</p>
+                        <h3>Robo Industrial AF-600</h3>
+                        <p class="descricao-curta">Braco robotico de 6 eixos com alcance de 1.4m e payload de 10kg.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 15.999,90</span>
+                        </div>
+                        <span class="etiqueta-novo">NOVO</span>
+                    </div>
+                </a>
+
+                <a href="produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura"><span>AF-800</span></div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">SCADA</p>
+                        <h3>Sistema SCADA AF-800</h3>
+                        <p class="descricao-curta">Plataforma SCADA para monitoramento e controle de processos industriais em tempo real.</p>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 8.999,90</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="grade-rodape">
+            <div class="marca-rodape">
+                <div class="logo-rodape">Auto<span>Flow</span></div>
+                <p>Solucoes completas em automacao industrial para empresas que buscam eficiencia, precisao e inovacao tecnologica.</p>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Produtos</h4>
+                <a href="produtos.html">Sensores</a>
+                <a href="produtos.html">Controladores</a>
+                <a href="produtos.html">Inversores</a>
+                <a href="produtos.html">Robotica</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Empresa</h4>
+                <a href="quem-somos.html">Quem Somos</a>
+                <a href="contato.html">Contato</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="pedidos.html">Pedidos</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Atendimento</h4>
+                <a href="contato.html">(11) 3000-0000</a>
+                <a href="contato.html">contato@autoflow.com.br</a>
+                <a href="contato.html">Seg-Sex: 8h as 18h</a>
+            </div>
+        </div>
+        <div class="base-rodape">
+            <p>2025 AutoFlow Automacao Industrial. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

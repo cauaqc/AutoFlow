@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedidos - AutoFlow</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/pedidos.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo">Auto<span>Flow</span></a>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="quem-somos.html">Quem Somos</a>
+            <a href="contato.html">Contato</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="pedidos.html" class="ativo">Pedidos</a>
+        </nav>
+        <form class="busca-cabecalho" action="busca.html" method="get">
+            <input type="text" name="q" placeholder="Buscar produtos...">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <div class="faixa-pagina">
+        <h1>Meus Pedidos</h1>
+        <p class="caminho"><a href="../index.html">Inicio</a> &rsaquo; Pedidos</p>
+    </div>
+
+    <div class="container">
+        <div class="pedidos-layout">
+
+            <main class="lista-pedidos">
+
+                <div class="pedidos-topo">
+                    <h2>Itens no pedido</h2>
+                    <a href="produtos.html" class="link-continuar">Continuar comprando</a>
+                </div>
+
+                <div class="pedidos-tabela">
+
+                    <div class="cabecalho-tabela">
+                        <span class="coluna-produto">Produto</span>
+                        <span class="coluna-preco">Preco unit.</span>
+                        <span class="coluna-qtd">Quantidade</span>
+                        <span class="coluna-subtotal">Subtotal</span>
+                        <span class="coluna-acao"></span>
+                    </div>
+
+                    <div class="tabela-linha">
+                        <div class="coluna-produto">
+                            <div class="imagem-item imagem-azul">
+                                <svg viewBox="0 0 80 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <line x1="40" y1="2" x2="40" y2="16" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                                    <ellipse cx="40" cy="20" rx="22" ry="7" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1.5"/>
+                                    <line x1="18" y1="20" x2="18" y2="96" stroke="white" stroke-width="1.5"/>
+                                    <line x1="62" y1="20" x2="62" y2="96" stroke="white" stroke-width="1.5"/>
+                                    <rect x="18" y="34" width="44" height="9" rx="2" fill="rgba(249,115,22,0.25)" stroke="#f97316" stroke-width="1.5"/>
+                                    <circle cx="53" cy="38" r="3.5" fill="#f97316"/>
+                                    <line x1="18" y1="58" x2="62" y2="58" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <line x1="18" y1="65" x2="62" y2="65" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <line x1="18" y1="72" x2="62" y2="72" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <line x1="18" y1="79" x2="62" y2="79" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <line x1="18" y1="86" x2="62" y2="86" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <ellipse cx="40" cy="96" rx="22" ry="7" fill="rgba(249,115,22,0.2)" stroke="#f97316" stroke-width="1.5"/>
+                                    <path d="M22 110 Q40 104 58 110" stroke="#f97316" stroke-width="1.5" stroke-dasharray="3 2" fill="none" opacity="0.75"/>
+                                    <path d="M15 120 Q40 112 65 120" stroke="#f97316" stroke-width="1" stroke-dasharray="3 2" fill="none" opacity="0.4"/>
+                                </svg>
+                            </div>
+                            <div class="info-item">
+                                <p class="item-nome">Sensor de Proximidade AF-100</p>
+                                <p class="item-modelo">Modelo: AF-100-IND-12MM</p>
+                                <p class="categoria-item">Sensores</p>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <span class="preco-unitario">R$ 299,90</span>
+                        </div>
+                        <div class="coluna-qtd">
+                            <div class="qtd-controle">
+                                <button type="button" class="botao-qtd">-</button>
+                                <input type="number" value="2" min="1" max="99" class="entrada-qtd">
+                                <button type="button" class="botao-qtd">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-subtotal">
+                            <span class="subtotal-valor">R$ 599,80</span>
+                        </div>
+                        <div class="coluna-acao">
+                            <button type="button" class="botao-remover">Remover</button>
+                        </div>
+                    </div>
+
+                    <div class="tabela-linha">
+                        <div class="coluna-produto">
+                            <div class="imagem-item imagem-escura">
+                                <svg viewBox="0 0 140 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0" y="4" width="140" height="6" rx="2" fill="rgba(255,255,255,0.35)"/>
+                                    <rect x="0" y="80" width="140" height="6" rx="2" fill="rgba(255,255,255,0.35)"/>
+                                    <rect x="5" y="10" width="130" height="66" rx="4" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1.5"/>
+                                    <rect x="10" y="15" width="34" height="56" rx="3" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <circle cx="19" cy="22" r="3" fill="#22c55e"/>
+                                    <circle cx="28" cy="22" r="3" fill="#f97316"/>
+                                    <circle cx="37" cy="22" r="3" fill="rgba(255,255,255,0.3)"/>
+                                    <text x="27" y="48" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="sans-serif" font-weight="bold">CPU</text>
+                                    <rect x="49" y="15" width="81" height="56" rx="3" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                                    <rect x="55" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="69" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="83" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="97" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="111" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="55" y="57" width="10" height="13" rx="2" fill="rgba(249,115,22,0.4)" stroke="#f97316" stroke-width="1"/>
+                                    <rect x="69" y="57" width="10" height="13" rx="2" fill="rgba(249,115,22,0.4)" stroke="#f97316" stroke-width="1"/>
+                                    <rect x="83" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="97" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="111" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                                    <rect x="55" y="38" width="66" height="13" rx="2" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <circle cx="65" cy="44" r="2.5" fill="#22c55e"/>
+                                    <circle cx="74" cy="44" r="2.5" fill="#22c55e"/>
+                                    <circle cx="83" cy="44" r="2.5" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="92" cy="44" r="2.5" fill="#f97316"/>
+                                    <circle cx="101" cy="44" r="2.5" fill="#22c55e"/>
+                                    <circle cx="110" cy="44" r="2.5" fill="rgba(255,255,255,0.3)"/>
+                                </svg>
+                            </div>
+                            <div class="info-item">
+                                <p class="item-nome">Controlador PLC AF-200</p>
+                                <p class="item-modelo">Modelo: AF-200-PLC-32IO</p>
+                                <p class="categoria-item">Controladores</p>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <span class="preco-unitario">R$ 1.499,90</span>
+                        </div>
+                        <div class="coluna-qtd">
+                            <div class="qtd-controle">
+                                <button type="button" class="botao-qtd">-</button>
+                                <input type="number" value="1" min="1" max="99" class="entrada-qtd">
+                                <button type="button" class="botao-qtd">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-subtotal">
+                            <span class="subtotal-valor">R$ 1.499,90</span>
+                        </div>
+                        <div class="coluna-acao">
+                            <button type="button" class="botao-remover">Remover</button>
+                        </div>
+                    </div>
+
+                    <div class="tabela-linha">
+                        <div class="coluna-produto">
+                            <div class="imagem-item imagem-azul">
+                                <svg viewBox="0 0 132 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0" y="6" width="132" height="8" rx="2" fill="rgba(255,255,255,0.35)"/>
+                                    <rect x="0" y="74" width="132" height="8" rx="2" fill="rgba(255,255,255,0.35)"/>
+                                    <rect x="8" y="8" width="116" height="72" rx="3" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1.5"/>
+                                    <rect x="14" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="28" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="42" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="56" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="70" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="84" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="98" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="112" y="12" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="12" y="32" width="108" height="22" rx="3" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                    <circle cx="22" cy="43" r="3.5" fill="#22c55e"/>
+                                    <circle cx="35" cy="43" r="3.5" fill="#22c55e"/>
+                                    <circle cx="48" cy="43" r="3.5" fill="#f97316"/>
+                                    <circle cx="61" cy="43" r="3.5" fill="#22c55e"/>
+                                    <circle cx="74" cy="43" r="3.5" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="87" cy="43" r="3.5" fill="#22c55e"/>
+                                    <circle cx="100" cy="43" r="3.5" fill="#22c55e"/>
+                                    <circle cx="113" cy="43" r="3.5" fill="rgba(255,255,255,0.3)"/>
+                                    <rect x="14" y="60" width="9" height="14" rx="2" fill="rgba(249,115,22,0.35)" stroke="#f97316" stroke-width="1"/>
+                                    <rect x="28" y="60" width="9" height="14" rx="2" fill="rgba(249,115,22,0.35)" stroke="#f97316" stroke-width="1"/>
+                                    <rect x="42" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="56" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="70" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="84" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="98" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                    <rect x="112" y="60" width="9" height="14" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                </svg>
+                            </div>
+                            <div class="info-item">
+                                <p class="item-nome">Modulo de I/O AF-400</p>
+                                <p class="item-modelo">Modelo: AF-400-IO-16</p>
+                                <p class="categoria-item">Modulos</p>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <span class="preco-unitario">R$ 599,90</span>
+                        </div>
+                        <div class="coluna-qtd">
+                            <div class="qtd-controle">
+                                <button type="button" class="botao-qtd">-</button>
+                                <input type="number" value="3" min="1" max="99" class="entrada-qtd">
+                                <button type="button" class="botao-qtd">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-subtotal">
+                            <span class="subtotal-valor">R$ 1.799,70</span>
+                        </div>
+                        <div class="coluna-acao">
+                            <button type="button" class="botao-remover">Remover</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="pedido-obs">
+                    <label for="obs">Observacoes do pedido (opcional):</label>
+                    <textarea id="obs" name="obs" rows="3" placeholder="Instrucoes especiais, prazo desejado, condicoes de entrega..."></textarea>
+                </div>
+
+                <div class="cupom-area">
+                    <label for="cupom">Cupom de desconto:</label>
+                    <div class="entrada-cupom">
+                        <input type="text" id="cupom" name="cupom" placeholder="Digite o cupom">
+                        <button type="button" class="botao-contorno">Aplicar</button>
+                    </div>
+                </div>
+
+            </main>
+
+            <aside class="resumo-pedido">
+
+                <div class="cartao-resumo">
+                    <h3>Resumo do Pedido</h3>
+
+                    <div class="resumo-linha">
+                        <span>Subtotal (6 itens)</span>
+                        <span>R$ 3.899,40</span>
+                    </div>
+                    <div class="resumo-linha">
+                        <span>Desconto</span>
+                        <span class="desconto-valor">- R$ 0,00</span>
+                    </div>
+
+                    <div class="resumo-frete">
+                        <p class="rotulo-frete">Calcular frete:</p>
+                        <div class="frete-cep">
+                            <input type="text" placeholder="Digite o CEP" name="cep-frete">
+                            <button type="button" class="botao-contorno">Calcular</button>
+                        </div>
+                        <div class="frete-opcoes">
+                            <label class="frete-opcao">
+                                <input type="radio" name="frete" checked>
+                                <div>
+                                    <span class="frete-nome">PAC - Correios</span>
+                                    <span class="frete-prazo">5 a 8 dias uteis</span>
+                                </div>
+                                <span class="frete-preco">R$ 45,00</span>
+                            </label>
+                            <label class="frete-opcao">
+                                <input type="radio" name="frete">
+                                <div>
+                                    <span class="frete-nome">SEDEX - Correios</span>
+                                    <span class="frete-prazo">1 a 3 dias uteis</span>
+                                </div>
+                                <span class="frete-preco">R$ 89,00</span>
+                            </label>
+                            <label class="frete-opcao">
+                                <input type="radio" name="frete">
+                                <div>
+                                    <span class="frete-nome">Transportadora AF</span>
+                                    <span class="frete-prazo">3 a 5 dias uteis</span>
+                                </div>
+                                <span class="frete-preco">R$ 35,00</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="resumo-total">
+                        <span>Total</span>
+                        <span class="total-valor">R$ 3.944,40</span>
+                    </div>
+                    <p class="parcelamento">ou 3x de R$ 1.314,80 sem juros</p>
+
+                    <div class="resumo-pagamento">
+                        <p class="rotulo-pagamento">Forma de pagamento:</p>
+                        <select name="pagamento">
+                            <option value="">Selecione</option>
+                            <option value="boleto">Boleto Bancario</option>
+                            <option value="pix">Pix</option>
+                            <option value="credito">Cartao de Credito</option>
+                            <option value="faturado">Faturado (PJ)</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="botao-primario botao-finalizar">Finalizar Pedido</button>
+
+                    <div class="resumo-seguranca">
+                        <div class="icone-seguranca"></div>
+                        <p>Compra 100% segura. Seus dados estao protegidos com criptografia SSL.</p>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <div class="grade-rodape">
+            <div class="marca-rodape">
+                <div class="logo-rodape">Auto<span>Flow</span></div>
+                <p>Solucoes completas em automacao industrial para empresas que buscam eficiencia, precisao e inovacao tecnologica.</p>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Produtos</h4>
+                <a href="produtos.html">Sensores</a>
+                <a href="produtos.html">Controladores</a>
+                <a href="produtos.html">Inversores</a>
+                <a href="produtos.html">Robotica</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Empresa</h4>
+                <a href="quem-somos.html">Quem Somos</a>
+                <a href="contato.html">Contato</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="pedidos.html">Pedidos</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Atendimento</h4>
+                <a href="contato.html">(11) 3000-0000</a>
+                <a href="contato.html">contato@autoflow.com.br</a>
+                <a href="contato.html">Seg-Sex: 8h as 18h</a>
+            </div>
+        </div>
+        <div class="base-rodape">
+            <p>2025 AutoFlow Automacao Industrial. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

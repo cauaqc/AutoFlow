@@ -1,0 +1,431 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>AutoFlow - Automação Industrial</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Auto<span>Flow</span></a>
+        <nav>
+            <a href="index.html" class="ativo">Início</a>
+            <a href="html/produtos.html">Produtos</a>
+            <a href="html/quem-somos.html">Quem Somos</a>
+            <a href="html/contato.html">Contato</a>
+            <a href="html/cadastro.html">Cadastro</a>
+            <a href="html/pedidos.html">Pedidos</a>
+        </nav>
+        <form class="busca-cabecalho" action="html/busca.html" method="get">
+            <input type="text" name="q" placeholder="Buscar produtos...">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <section class="heroi">
+        <div class="conteudo-heroi">
+            <p class="etiqueta-heroi">Novidade 2025</p>
+            <h1>Automação que <span>transforma</span> sua produção</h1>
+            <p class="descricao-heroi">Equipamentos industriais de alta performance para otimizar seus processos com precisão e eficiência.</p>
+            <div class="botoes-heroi">
+                <a href="html/produtos.html" class="botao-primario">Ver Produtos</a>
+                <a href="html/quem-somos.html" class="botao-contorno-branco">Conheça a AutoFlow</a>
+            </div>
+        </div>
+        <div class="visual-heroi">
+            <div class="cartao-heroi">
+                <svg class="icone-cartao-heroi" viewBox="0 0 220 168" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="auto">
+                    <!-- Monitor frame -->
+                    <rect x="2" y="2" width="216" height="148" rx="8" fill="rgba(0,0,0,0.4)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+                    <rect x="7" y="7" width="206" height="138" rx="5" fill="rgba(0,15,40,0.85)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                    <!-- Top status bar -->
+                    <rect x="10" y="10" width="200" height="13" rx="2" fill="rgba(249,115,22,0.2)" stroke="rgba(249,115,22,0.4)" stroke-width="0.5"/>
+                    <circle cx="17" cy="16" r="3.5" fill="#f97316"/>
+                    <rect x="24" y="13" width="55" height="5" rx="1" fill="rgba(255,255,255,0.25)"/>
+                    <circle cx="194" cy="16" r="3.5" fill="#22c55e"/>
+                    <circle cx="204" cy="16" r="3.5" fill="#22c55e"/>
+                    <!-- Gauge 1 - Eficiencia -->
+                    <circle cx="42" cy="62" r="26" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                    <path d="M20 74 A26 26 0 0 1 42 36" stroke="rgba(255,255,255,0.12)" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    <path d="M20 74 A26 26 0 0 1 58 52" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    <text x="42" y="65" text-anchor="middle" font-size="9" fill="white" font-family="monospace" font-weight="bold">87%</text>
+                    <text x="42" y="77" text-anchor="middle" font-size="5.5" fill="rgba(255,255,255,0.45)" font-family="sans-serif">EFICIENCIA</text>
+                    <!-- Gauge 2 - Carga -->
+                    <circle cx="100" cy="62" r="26" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                    <path d="M78 74 A26 26 0 0 1 100 36" stroke="rgba(255,255,255,0.12)" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    <path d="M78 74 A26 26 0 0 1 110 58" stroke="#22c55e" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    <text x="100" y="65" text-anchor="middle" font-size="9" fill="white" font-family="monospace" font-weight="bold">62%</text>
+                    <text x="100" y="77" text-anchor="middle" font-size="5.5" fill="rgba(255,255,255,0.45)" font-family="sans-serif">CARGA</text>
+                    <!-- Right chart -->
+                    <rect x="132" y="28" width="80" height="62" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                    <text x="137" y="38" font-size="6" fill="rgba(255,255,255,0.45)" font-family="sans-serif">PRODUCAO / hora</text>
+                    <line x1="137" y1="82" x2="207" y2="82" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+                    <line x1="137" y1="70" x2="207" y2="70" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+                    <line x1="137" y1="58" x2="207" y2="58" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+                    <polyline points="137,78 149,72 161,75 173,63 185,67 197,57 207,61" fill="none" stroke="#f97316" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+                    <circle cx="207" cy="61" r="3" fill="#f97316"/>
+                    <!-- Process flow -->
+                    <rect x="10" y="100" width="38" height="28" rx="3" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <text x="29" y="118" text-anchor="middle" font-size="5.5" fill="rgba(255,255,255,0.65)" font-family="sans-serif">SENSOR</text>
+                    <line x1="48" y1="114" x2="60" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <rect x="60" y="100" width="38" height="28" rx="3" fill="rgba(249,115,22,0.15)" stroke="#f97316" stroke-width="1"/>
+                    <text x="79" y="118" text-anchor="middle" font-size="5.5" fill="#f97316" font-family="sans-serif">PLC</text>
+                    <line x1="98" y1="114" x2="110" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <rect x="110" y="100" width="38" height="28" rx="3" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <text x="129" y="118" text-anchor="middle" font-size="5.5" fill="rgba(255,255,255,0.65)" font-family="sans-serif">INVERSOR</text>
+                    <line x1="148" y1="114" x2="160" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <rect x="160" y="100" width="50" height="28" rx="3" fill="rgba(34,197,94,0.12)" stroke="#22c55e" stroke-width="1"/>
+                    <circle cx="173" cy="114" r="3.5" fill="#22c55e"/>
+                    <text x="192" y="118" text-anchor="middle" font-size="5.5" fill="#22c55e" font-family="sans-serif">ONLINE</text>
+                    <!-- Monitor stand -->
+                    <rect x="102" y="150" width="16" height="10" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <rect x="88" y="160" width="44" height="6" rx="2" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                </svg>
+                <p class="rotulo-cartao-heroi">Sistema de Automação Industrial</p>
+                <p class="subtitulo-cartao-heroi">Controle total em tempo real</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="barra-promo">
+        <div class="barra-promo-interna">
+            <div class="item-promo"><strong>OFERTA</strong> — Sensor AF-100 com 20% OFF</div>
+            <div class="item-promo"><strong>LANCAMENTO</strong> — Robo Industrial AF-600 disponivel</div>
+            <div class="item-promo"><strong>FRETE GRATIS</strong> — em compras acima de R$ 2.000</div>
+        </div>
+    </section>
+
+    <section class="categorias">
+        <div class="container">
+            <h2 class="titulo-secao">Categorias</h2>
+            <div class="grade-categorias">
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-sensor">
+                        <!-- Sensor: ondas de radar -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8.288 15.038a5.25 5.25 0 017.424 0"/>
+                            <path d="M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0"/>
+                            <path d="M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0"/>
+                            <circle cx="12" cy="20" r="1" fill="#334155"/>
+                        </svg>
+                    </div>
+                    <span>Sensores</span>
+                </a>
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-controle">
+                        <!-- Controladores: chip/CPU -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="7" y="7" width="10" height="10" rx="1"/>
+                            <path d="M9 7V4M12 7V4M15 7V4"/>
+                            <path d="M9 20v-3M12 20v-3M15 20v-3"/>
+                            <path d="M7 9H4M7 12H4M7 15H4"/>
+                            <path d="M20 9h-3M20 12h-3M20 15h-3"/>
+                        </svg>
+                    </div>
+                    <span>Controladores</span>
+                </a>
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-inversor">
+                        <!-- Inversores: onda senoidal (frequencia) -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 12 Q5 4 8 12 Q11 20 14 12 Q17 4 20 12 Q21.5 16 23 12"/>
+                        </svg>
+                    </div>
+                    <span>Inversores</span>
+                </a>
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-robotica">
+                        <!-- Robotica: braco robotico -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="19" width="8" height="3" rx="1"/>
+                            <rect x="6" y="12" width="3" height="8" rx="1"/>
+                            <circle cx="7.5" cy="12" r="2"/>
+                            <line x1="7.5" y1="10" x2="17" y2="6"/>
+                            <circle cx="17" cy="6" r="2"/>
+                            <line x1="17" y1="4" x2="19.5" y2="2.5"/>
+                            <line x1="17" y1="8" x2="19.5" y2="9.5"/>
+                        </svg>
+                    </div>
+                    <span>Robotica</span>
+                </a>
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-scada">
+                        <!-- SCADA: monitor com grafico -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <polyline points="6,14 9,10 12,12 15,7 18,11"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <span>SCADA</span>
+                </a>
+                <a href="html/produtos.html" class="cartao-categoria">
+                    <div class="icone-cat cat-painel">
+                        <!-- Paineis: painel com disjuntores -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="2" width="16" height="20" rx="2"/>
+                            <rect x="7" y="5" width="4" height="7" rx="1"/>
+                            <rect x="13" y="5" width="4" height="7" rx="1"/>
+                            <line x1="7" y1="16" x2="17" y2="16"/>
+                            <line x1="7" y1="19" x2="17" y2="19"/>
+                        </svg>
+                    </div>
+                    <span>Paineis</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="destaque">
+        <div class="container">
+            <h2 class="titulo-secao">Produtos em Destaque</h2>
+            <div class="grade-produtos">
+                <!-- AF-100: Sensor de Proximidade -->
+                <a href="html/produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul">
+                        <svg viewBox="0 0 80 128" fill="none" xmlns="http://www.w3.org/2000/svg" width="62" height="148">
+                            <line x1="40" y1="2" x2="40" y2="16" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                            <ellipse cx="40" cy="20" rx="22" ry="7" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1.5"/>
+                            <line x1="18" y1="20" x2="18" y2="96" stroke="white" stroke-width="1.5"/>
+                            <line x1="62" y1="20" x2="62" y2="96" stroke="white" stroke-width="1.5"/>
+                            <rect x="18" y="34" width="44" height="9" rx="2" fill="rgba(249,115,22,0.25)" stroke="#f97316" stroke-width="1.5"/>
+                            <circle cx="53" cy="38" r="3.5" fill="#f97316"/>
+                            <line x1="18" y1="58" x2="62" y2="58" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <line x1="18" y1="65" x2="62" y2="65" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <line x1="18" y1="72" x2="62" y2="72" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <line x1="18" y1="79" x2="62" y2="79" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <line x1="18" y1="86" x2="62" y2="86" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <ellipse cx="40" cy="96" rx="22" ry="7" fill="rgba(249,115,22,0.2)" stroke="#f97316" stroke-width="1.5"/>
+                            <path d="M22 110 Q40 104 58 110" stroke="#f97316" stroke-width="1.5" stroke-dasharray="3 2" fill="none" opacity="0.75"/>
+                            <path d="M15 120 Q40 112 65 120" stroke="#f97316" stroke-width="1" stroke-dasharray="3 2" fill="none" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Sensores</p>
+                        <h3>Sensor de Proximidade AF-100</h3>
+                        <div class="preco-produto">
+                            <span class="preco-anterior">R$ 374,90</span>
+                            <span class="preco-atual">R$ 299,90</span>
+                        </div>
+                        <span class="etiqueta-oferta">20% OFF</span>
+                    </div>
+                </a>
+                <!-- AF-200: Controlador PLC -->
+                <a href="html/produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura">
+                        <svg viewBox="0 0 140 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="140" height="90">
+                            <rect x="0" y="4" width="140" height="6" rx="2" fill="rgba(255,255,255,0.35)"/>
+                            <rect x="0" y="80" width="140" height="6" rx="2" fill="rgba(255,255,255,0.35)"/>
+                            <rect x="5" y="10" width="130" height="66" rx="4" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1.5"/>
+                            <rect x="10" y="15" width="34" height="56" rx="3" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                            <circle cx="19" cy="22" r="3" fill="#22c55e"/>
+                            <circle cx="28" cy="22" r="3" fill="#f97316"/>
+                            <circle cx="37" cy="22" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <text x="27" y="48" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="sans-serif" font-weight="bold">CPU</text>
+                            <rect x="49" y="15" width="81" height="56" rx="3" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                            <rect x="55" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="69" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="83" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="97" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="111" y="20" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="55" y="57" width="10" height="13" rx="2" fill="rgba(249,115,22,0.4)" stroke="#f97316" stroke-width="1"/>
+                            <rect x="69" y="57" width="10" height="13" rx="2" fill="rgba(249,115,22,0.4)" stroke="#f97316" stroke-width="1"/>
+                            <rect x="83" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="97" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="111" y="57" width="10" height="13" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="55" y="38" width="66" height="13" rx="2" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <circle cx="65" cy="44" r="2.5" fill="#22c55e"/>
+                            <circle cx="74" cy="44" r="2.5" fill="#22c55e"/>
+                            <circle cx="83" cy="44" r="2.5" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="92" cy="44" r="2.5" fill="#f97316"/>
+                            <circle cx="101" cy="44" r="2.5" fill="#22c55e"/>
+                            <circle cx="110" cy="44" r="2.5" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                    </div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Controladores</p>
+                        <h3>Controlador PLC AF-200</h3>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 1.499,90</span>
+                        </div>
+                    </div>
+                </a>
+                <!-- AF-500: Inversor de Frequencia -->
+                <a href="html/produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-azul">
+                        <svg viewBox="0 0 88 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="74" height="120">
+                            <rect x="2" y="18" width="7" height="72" rx="1" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                            <rect x="10" y="22" width="4" height="64" rx="1" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="15" y="4" width="58" height="112" rx="4" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1.5"/>
+                            <rect x="79" y="18" width="7" height="72" rx="1" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                            <rect x="74" y="22" width="4" height="64" rx="1" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="21" y="11" width="46" height="30" rx="3" fill="rgba(0,0,0,0.4)" stroke="#f97316" stroke-width="1.5"/>
+                            <text x="44" y="20" text-anchor="middle" font-size="7" fill="#f97316" font-family="monospace" font-weight="bold">50.0 Hz</text>
+                            <rect x="25" y="22" width="5" height="8" rx="1" fill="#f97316" opacity="0.5"/>
+                            <rect x="32" y="19" width="5" height="11" rx="1" fill="#f97316" opacity="0.75"/>
+                            <rect x="39" y="16" width="5" height="14" rx="1" fill="#f97316" opacity="0.9"/>
+                            <rect x="46" y="20" width="5" height="10" rx="1" fill="#f97316" opacity="0.75"/>
+                            <rect x="53" y="23" width="5" height="7" rx="1" fill="#f97316" opacity="0.5"/>
+                            <rect x="60" y="18" width="4" height="12" rx="1" fill="#f97316" opacity="0.65"/>
+                            <rect x="21" y="47" width="20" height="12" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <rect x="47" y="47" width="20" height="12" rx="2" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1"/>
+                            <circle cx="26" cy="66" r="3" fill="#22c55e"/>
+                            <circle cx="36" cy="66" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="52" cy="66" r="3" fill="#f97316"/>
+                            <circle cx="62" cy="66" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="21" y="78" width="46" height="30" rx="2" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                            <rect x="24" y="82" width="8" height="18" rx="1" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                            <rect x="35" y="82" width="8" height="18" rx="1" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                            <rect x="46" y="82" width="8" height="18" rx="1" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                            <rect x="57" y="82" width="8" height="18" rx="1" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Inversores</p>
+                        <h3>Inversor de Frequencia AF-500</h3>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 2.199,90</span>
+                        </div>
+                    </div>
+                </a>
+                <!-- AF-600: Robo Industrial -->
+                <a href="html/produto.html" class="cartao-produto">
+                    <div class="imagem-produto imagem-escura">
+                        <svg viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="120" height="100">
+                            <ellipse cx="32" cy="92" rx="26" ry="7" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1.5"/>
+                            <rect x="8" y="78" width="48" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1.5"/>
+                            <rect x="24" y="54" width="16" height="28" rx="4" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1.5"/>
+                            <circle cx="32" cy="54" r="9" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+                            <circle cx="32" cy="54" r="4" fill="#f97316"/>
+                            <rect x="27" y="22" width="10" height="34" rx="4" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="1.5"/>
+                            <circle cx="32" cy="22" r="9" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+                            <circle cx="32" cy="22" r="4" fill="#f97316"/>
+                            <line x1="32" y1="22" x2="78" y2="16" stroke="white" stroke-width="10" stroke-linecap="round"/>
+                            <line x1="32" y1="22" x2="78" y2="16" stroke="rgba(255,255,255,0.08)" stroke-width="7" stroke-linecap="round"/>
+                            <circle cx="78" cy="16" r="8" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+                            <circle cx="78" cy="16" r="3.5" fill="#f97316"/>
+                            <line x1="78" y1="16" x2="98" y2="8" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                            <line x1="98" y1="8" x2="112" y2="3" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="98" y1="8" x2="114" y2="13" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M58 46 Q85 30 96 50" stroke="#f97316" stroke-width="1.5" stroke-dasharray="4 3" fill="none" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div class="info-produto">
+                        <p class="categoria-produto">Robotica</p>
+                        <h3>Robo Industrial AF-600</h3>
+                        <div class="preco-produto">
+                            <span class="preco-atual">R$ 15.999,90</span>
+                        </div>
+                        <span class="etiqueta-novo">NOVO</span>
+                    </div>
+                </a>
+            </div>
+            <div class="rodape-destaque">
+                <a href="html/produtos.html" class="botao-primario">Ver todos os produtos</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner-promo">
+        <div class="conteudo-banner">
+            <p class="etiqueta-banner">Sistema SCADA</p>
+            <h2>Controle total da sua linha de producao</h2>
+            <p>O Sistema SCADA AF-800 integra todos os seus equipamentos em um unico painel de controle com monitoramento em tempo real.</p>
+            <a href="html/produto.html" class="botao-primario-branco">Conhecer o AF-800</a>
+        </div>
+        <div class="imagem-banner">
+            <div class="painel-scada">
+                <svg viewBox="0 0 132 102" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="auto">
+                    <rect x="4" y="4" width="124" height="80" rx="5" fill="rgba(0,0,0,0.35)" stroke="white" stroke-width="1.5"/>
+                    <rect x="9" y="9" width="114" height="70" rx="3" fill="rgba(0,20,50,0.65)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <rect x="12" y="12" width="108" height="9" rx="1" fill="rgba(249,115,22,0.25)" stroke="rgba(249,115,22,0.55)" stroke-width="0.5"/>
+                    <circle cx="17" cy="16" r="3" fill="#f97316" opacity="0.85"/>
+                    <rect x="24" y="14" width="32" height="4" rx="1" fill="rgba(255,255,255,0.3)"/>
+                    <circle cx="32" cy="42" r="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <path d="M21 49 A16 16 0 0 1 32 26" stroke="#f97316" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <text x="32" y="46" text-anchor="middle" font-size="6" fill="rgba(255,255,255,0.85)" font-family="monospace">87%</text>
+                    <circle cx="74" cy="42" r="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                    <path d="M63 49 A16 16 0 0 1 76 26" stroke="#22c55e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <text x="74" y="46" text-anchor="middle" font-size="6" fill="rgba(255,255,255,0.85)" font-family="monospace">62%</text>
+                    <rect x="96" y="26" width="24" height="30" rx="2" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+                    <polyline points="98,48 103,42 108,45 113,36 118,40" fill="none" stroke="#f97316" stroke-width="1.5" stroke-linejoin="round"/>
+                    <rect x="12" y="63" width="20" height="12" rx="2" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                    <line x1="32" y1="69" x2="42" y2="69" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+                    <circle cx="47" cy="69" r="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                    <line x1="53" y1="69" x2="63" y2="69" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+                    <rect x="63" y="63" width="20" height="12" rx="2" fill="rgba(249,115,22,0.2)" stroke="#f97316" stroke-width="1"/>
+                    <line x1="83" y1="69" x2="93" y2="69" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+                    <rect x="93" y="63" width="20" height="12" rx="2" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+                    <rect x="59" y="84" width="14" height="8" rx="2" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                    <rect x="48" y="92" width="36" height="6" rx="2" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="diferenciais">
+        <div class="container">
+            <h2 class="titulo-secao">Por que escolher a AutoFlow?</h2>
+            <div class="grade-diferenciais">
+                <div class="item-diferencial">
+                    <div class="numero-diferencial">20+</div>
+                    <h3>Anos de Experiencia</h3>
+                    <p>Lideranca comprovada no mercado de automacao industrial brasileiro com centenas de projetos entregues.</p>
+                </div>
+                <div class="item-diferencial">
+                    <div class="numero-diferencial">ISO</div>
+                    <h3>Certificacao Internacional</h3>
+                    <p>Equipamentos desenvolvidos com os mais avancados padroes internacionais ISO 9001 e IEC 61508.</p>
+                </div>
+                <div class="item-diferencial">
+                    <div class="numero-diferencial">24h</div>
+                    <h3>Suporte Especializado</h3>
+                    <p>Time tecnico disponivel para instalacao, configuracao e manutencao dos seus equipamentos.</p>
+                </div>
+                <div class="item-diferencial">
+                    <div class="numero-diferencial">30%</div>
+                    <h3>Reducao de Custos</h3>
+                    <p>Nossos clientes registram em media 30% de reducao nos custos operacionais apos a implantacao.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="grade-rodape">
+            <div class="marca-rodape">
+                <div class="logo-rodape">Auto<span>Flow</span></div>
+                <p>Solucoes completas em automacao industrial para empresas que buscam eficiencia, precisao e inovacao tecnologica.</p>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Produtos</h4>
+                <a href="html/produtos.html">Sensores</a>
+                <a href="html/produtos.html">Controladores</a>
+                <a href="html/produtos.html">Inversores</a>
+                <a href="html/produtos.html">Robotica</a>
+                <a href="html/produtos.html">SCADA</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Empresa</h4>
+                <a href="html/quem-somos.html">Quem Somos</a>
+                <a href="html/contato.html">Contato</a>
+                <a href="html/cadastro.html">Cadastro</a>
+                <a href="html/pedidos.html">Pedidos</a>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Atendimento</h4>
+                <a href="html/contato.html">(11) 3000-0000</a>
+                <a href="html/contato.html">contato@autoflow.com.br</a>
+                <a href="html/contato.html">Seg-Sex: 8h as 18h</a>
+            </div>
+        </div>
+        <div class="base-rodape">
+            <p>2025 AutoFlow Automacao Industrial. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

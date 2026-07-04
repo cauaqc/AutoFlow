@@ -1,0 +1,160 @@
+﻿/* ===== LAYOUT CONTATO ===== */
+.contato-layout {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 40px;
+    padding-bottom: 40px;
+    align-items: start;
+}
+
+/* ===== AREA DO FORMULARIO ===== */
+.area-formulario-contato h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.contato-intro {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.linha-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.botao-enviar {
+    padding: 14px 40px;
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+/* ===== SIDEBAR INFO ===== */
+.contato-info {
+    display: grid;
+    gap: 16px;
+}
+
+.cartao-info {
+    background-color: var(--light-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 20px;
+}
+
+.cartao-info h3 {
+    font-size: 14px;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.info-item {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+    align-items: start;
+}
+
+.info-item:last-child {
+    margin-bottom: 0;
+}
+
+.icone-info {
+    width: 36px;
+    height: 36px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.info-telefone   { color: #3b82f6; }
+.info-email { color: #10b981; }
+.info-localizacao { color: #f59e0b; }
+
+.rotulo-info {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-light);
+    margin-bottom: 3px;
+}
+
+.info-valor {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 2px;
+}
+
+.subtitulo-info {
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+/* ===== FILIAIS ===== */
+.filial-item {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.filial-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.filial-cidade {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 3px;
+}
+
+.endereco-filial {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-bottom: 2px;
+}
+
+.filial-tel {
+    font-size: 13px;
+    color: var(--accent);
+}
+
+/* ===== CARD DESTAQUE ===== */
+.cartao-info-destaque {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.cartao-info-destaque h3 {
+    color: var(--white);
+    border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+.cartao-info-destaque p {
+    font-size: 13px;
+    color: #aab4c8;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.cartao-info-telefone {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent);
+    margin-bottom: 4px;
+}
+
+.cartao-info-subtitulo {
+    font-size: 12px;
+    color: #aab4c8;
+}

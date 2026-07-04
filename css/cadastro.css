@@ -1,0 +1,124 @@
+﻿/* ===== WRAPPER CADASTRO ===== */
+.envoltorio-cadastro {
+    display: grid;
+    justify-content: center;
+    padding: 0 60px 40px;
+}
+
+.cartao-cadastro {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 36px 40px;
+    width: 700px;
+}
+
+/* ===== HEADER DO CADASTRO ===== */
+.cabecalho-cadastro {
+    text-align: center;
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.cadastro-logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.cadastro-logo span {
+    color: var(--accent);
+}
+
+.cabecalho-cadastro h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.cabecalho-cadastro p {
+    font-size: 14px;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* ===== SECOES DO FORM ===== */
+.titulo-secao-formulario {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    margin: 22px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.linha-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.linha-formulario-cep {
+    grid-template-columns: 160px 80px 1fr;
+}
+
+.grupo-formulario-cidade {
+    grid-column: span 1;
+}
+
+/* ===== TERMOS ===== */
+.opcao-termos {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    align-items: start;
+    font-size: 13px;
+    color: var(--text-light);
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.opcao-termos input {
+    margin-top: 2px;
+    cursor: pointer;
+    accent-color: var(--accent);
+}
+
+.opcao-termos a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.opcao-termos a:hover {
+    text-decoration: underline;
+}
+
+/* ===== BOTAO E LOGIN ===== */
+.botao-cadastrar {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.link-acesso {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-light);
+    margin-top: 16px;
+}
+
+.link-acesso a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-acesso a:hover {
+    text-decoration: underline;
+}
